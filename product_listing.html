@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Clone - Products</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <h1>Amazon Clone</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart 🛒</a>
+    </nav>
+  </header>
+
+  <section class="products">
+    <h2>Product Listing</h2>
+    <div class="product-list">
+      <div class="product">
+        <h3>iPhone 15</h3>
+        <p>₹70,000</p>
+        <button onclick="addToCart('iPhone 15', 70000)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <h3>Laptop</h3>
+        <p>₹50,000</p>
+        <button onclick="addToCart('Laptop', 50000)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <h3>Headphones</h3>
+        <p>₹2,000</p>
+        <button onclick="addToCart('Headphones', 2000)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
